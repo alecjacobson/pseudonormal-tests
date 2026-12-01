@@ -1,0 +1,140 @@
+{
+  "models": 2368,
+  "raw_failures": 12058,
+  "counted_failures": 12016,
+  "controls": 4736,
+  "all_trace_signs_faces_public_closest_match_cache": true,
+  "all_gpu_sum_replays_match_trace": true,
+  "separate_triangle_weight_mismatch": 0,
+  "separate_triangle_normal_mismatch": 0,
+  "separate_corner_angle_mismatch": 0,
+  "all": {
+    "categories": {
+      "wrong_triangle_set": 9222,
+      "nonfinite_vertex_angle": 1381,
+      "inconsistent_feature_classification": 1438,
+      "finite_arithmetic_or_closest_point": 7,
+      "reference_or_original_geometry": 9,
+      "float_input_geometry": 1
+    },
+    "fixed_by_ablation": {
+      "baseline": 0,
+      "clamp_nan_angles": 1381,
+      "robust_angles": 1381,
+      "exact_classification": 1716,
+      "exact_classification_robust_angles": 3095,
+      "robust_normals": 284,
+      "drop_extra_triangles": 9797,
+      "correct_triangle_set": 9820,
+      "correct_set_exact_classification": 11294,
+      "correct_set_robust_angles": 10561,
+      "correct_set_exact_classification_robust_normals": 12036,
+      "correct_set_exact_classification_and_point": 11302,
+      "correct_set_classification_clamp_and_point": 12043,
+      "exact_closest_point": 1272,
+      "drop_stale_triangles": 604
+    },
+    "overlapping_flags": {
+      "num_extra": 9884,
+      "num_missing": 46,
+      "num_missing_slivers": 2,
+      "num_stale": 1042,
+      "wrong_nearest_triangle": 118,
+      "num_wrong_local_classifications": 3003,
+      "nonfinite_weight": 1381,
+      "nonfinite_normal": 0,
+      "zero_normal": 0
+    },
+    "igl_float_agrees": 12030
+  },
+  "counted": {
+    "categories": {
+      "wrong_triangle_set": 9197,
+      "nonfinite_vertex_angle": 1381,
+      "inconsistent_feature_classification": 1438
+    },
+    "fixed_by_ablation": {
+      "baseline": 0,
+      "clamp_nan_angles": 1381,
+      "robust_angles": 1381,
+      "exact_classification": 1714,
+      "exact_classification_robust_angles": 3093,
+      "robust_normals": 283,
+      "drop_extra_triangles": 9781,
+      "correct_triangle_set": 9795,
+      "correct_set_exact_classification": 11269,
+      "correct_set_robust_angles": 10536,
+      "correct_set_exact_classification_robust_normals": 12010,
+      "correct_set_exact_classification_and_point": 11275,
+      "correct_set_classification_clamp_and_point": 12016,
+      "exact_closest_point": 1248,
+      "drop_stale_triangles": 603
+    },
+    "overlapping_flags": {
+      "num_extra": 9859,
+      "num_missing": 31,
+      "num_missing_slivers": 2,
+      "num_stale": 1037,
+      "wrong_nearest_triangle": 96,
+      "num_wrong_local_classifications": 2992,
+      "nonfinite_weight": 1381,
+      "nonfinite_normal": 0,
+      "zero_normal": 0
+    },
+    "igl_float_agrees": 12000
+  },
+  "excluded": {
+    "categories": {
+      "finite_arithmetic_or_closest_point": 7,
+      "reference_or_original_geometry": 9,
+      "wrong_triangle_set": 25,
+      "float_input_geometry": 1
+    },
+    "fixed_by_ablation": {
+      "baseline": 0,
+      "clamp_nan_angles": 0,
+      "robust_angles": 0,
+      "exact_classification": 2,
+      "exact_classification_robust_angles": 2,
+      "robust_normals": 1,
+      "drop_extra_triangles": 16,
+      "correct_triangle_set": 25,
+      "correct_set_exact_classification": 25,
+      "correct_set_robust_angles": 25,
+      "correct_set_exact_classification_robust_normals": 26,
+      "correct_set_exact_classification_and_point": 27,
+      "correct_set_classification_clamp_and_point": 27,
+      "exact_closest_point": 24,
+      "drop_stale_triangles": 1
+    },
+    "overlapping_flags": {
+      "num_extra": 25,
+      "num_missing": 15,
+      "num_missing_slivers": 0,
+      "num_stale": 5,
+      "wrong_nearest_triangle": 22,
+      "num_wrong_local_classifications": 11,
+      "nonfinite_weight": 0,
+      "nonfinite_normal": 0,
+      "zero_normal": 0
+    },
+    "igl_float_agrees": 30
+  },
+  "controls_changed": {
+    "baseline": 0,
+    "clamp_nan_angles": 0,
+    "robust_angles": 0,
+    "exact_classification": 0,
+    "exact_classification_robust_angles": 0,
+    "robust_normals": 0,
+    "drop_extra_triangles": 2,
+    "correct_triangle_set": 0,
+    "correct_set_exact_classification": 0,
+    "correct_set_robust_angles": 0,
+    "correct_set_exact_classification_robust_normals": 0,
+    "correct_set_exact_classification_and_point": 0,
+    "correct_set_classification_clamp_and_point": 0,
+    "exact_closest_point": 0,
+    "drop_stale_triangles": 0
+  }
+}

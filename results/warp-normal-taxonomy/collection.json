@@ -1,0 +1,12 @@
+{
+  "models": 2368,
+  "raw_failures": 12058,
+  "controls": 4736,
+  "gpu_batches": 12,
+  "maximum_models_per_batch": 200,
+  "sum_model_seconds": 100.74973414395936,
+  "warp_mesh_source_sha256": "a75f1f5de30a2c514b42810b614b616b43f1a98e386ad14500e3db1428c1635c",
+  "source_results": "results/pr2586-warp-cutoff-1e-5-4963",
+  "all_cached_signs_faces_public_closest_reproduced": true,
+  "notes": "Sum of per-model diagnostic times; excludes process startup and cache loading. Not a performance measurement."
+}

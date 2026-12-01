@@ -1,0 +1,22 @@
+{
+  "models": 2368,
+  "failures": 12058,
+  "category_counts_match": true,
+  "all_nonfinite_weights_explained_by_acos_domain": true,
+  "nan_contributions": {
+    "nonfinite_angle_contributions": 1511,
+    "cosine_above_one": 1511,
+    "cosine_below_minus_one": 0
+  },
+  "classification_point_details": {
+    "barycentric_feature_correct_on_all_wrong_triangles": 1401,
+    "barycentric_feature_wrong_on_some_triangle": 37,
+    "stable_cartesian_correct_on_all_wrong_triangles": 1438,
+    "stable_cartesian_wrong_on_some_triangle": 0
+  },
+  "classification_transitions": {
+    "1->2": 1438,
+    "1->1": 2
+  },
+  "representatives": 23
+}

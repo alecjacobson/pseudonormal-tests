@@ -1,0 +1,43 @@
+{
+  "dataset_revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+  "source_results": "results/pr2586-warp-cutoff-1e-5-4963",
+  "warp_revision": "915c3d4f56432e557339752eb619a7930c813d66",
+  "warp_mesh_source_sha256": "a75f1f5de30a2c514b42810b614b616b43f1a98e386ad14500e3db1428c1635c",
+  "exact_pr": 2587,
+  "exact_core_revision": "3c1ca79d2fd09b28b980364ec2c33c606df94a9c",
+  "predicates_revision": "b434435124d29a2e87d132636fac46e1090c6c2d",
+  "exact_module": ".cache/taxonomy-exact/_taxonomy_exact.cpython-312-x86_64-linux-gnu.so",
+  "exact_module_sha256": "fae0f4a68f4dffcd5038da0d5c11d2d59832ebb37ac06a6fe51e2afdcd82e5cb",
+  "predicates_sources": {
+    "predicates.c": "56c50ad57530c9a2c327e2beee50bb45ba1066460309a6953522c1595a2569f9",
+    "predicates.h": "2bc03ff5fa9115c007d84cce81ddc7dfb66309ac4dface2d640c419ab9406d04",
+    "CMakeLists.txt": "0dfc94de548bef54342d67e71f5af23ce38b2ac17b55adfcbe402d632d3457e0"
+  },
+  "sources": {
+    "collect_warp_taxonomy.py": "1732d567c104974dd90db92933749340e83b0e95c2bb32b903626bbf1b6a5540",
+    "warp_normal_trace.py": "131ba9576f583a0049b6775f7ad7a0b43c6e50555f87099d4c04adf525042103",
+    "analyze_warp_taxonomy.py": "7603c30bf081df716664334becb0a024fde6d2ec6ada92aa626693bf2d7f4d44",
+    "warp_taxonomy_ablation.py": "1942f89682bfa8c9f9e5e00e12960137a40801130946b1ae6c31f4cb75f66fbd",
+    "audit_warp_taxonomy.py": "9349f2b4f25f0902dfff7fbd5cedd911d5c45223bdbd56e52ece3e37e2d0fa16",
+    "test_taxonomy_exact.py": "869d284a9e8c79a6ca022081f2073d34ed7ea70156afd4c89a1a028009e16b4e",
+    "native_taxonomy/CMakeLists.txt": "17259f45c5d2f08e1381202d4b2bba55d286bc2da195bbbf91ebb66564c40d22",
+    "native_taxonomy/exact.cpp": "c6333c1507839a69dff79b27d9a7c8cb97e0ff5d35bf65513d4cc9672b3fd38f",
+    "gpu_taxonomy.sh": "ba8eba84a1639e66d12da6f9b0d3ca4d650fbdb9f2b994852980dab8edbd48bb"
+  },
+  "compiler": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "arithmetic": "Exact adapter/backend compiled with -fno-fast-math -ffp-contract=off. CUDA tracing retains pinned Warp defaults.",
+  "gpu_admission": "shared machine-wide locks in gpu_taxonomy.sh; each collection process handles at most 200 models",
+  "cpu_quota": "400000 100000",
+  "timing_note": "Diagnostic runs, not performance benchmarks. Model timings include CPU/GPU work and I/O under shared admission.",
+  "baseline_summary_sha256": "d8da5af4ea24c0945422097fec04f1987f4140255b806468a26c6007b94790b6",
+  "reference_coordinates": "results/full-4963/points/<file_id>.npz",
+  "point_trace_hashes": "point_cache_sha256.json",
+  "validation": {
+    "independent_rational_triangle_checks": 312,
+    "closed_tetrahedron_test": "passed",
+    "pytest_tests": 2,
+    "all_native_traces_match_cached_signs_faces_public_points": true,
+    "all_ablation_baseline_signs_match_native_traces": true,
+    "all_separate_triangle_weights_normals_and_angles_match": true
+  }
+}

@@ -5,6 +5,15 @@ Compare libigl and Warp mesh distances and signs on Thingi10K. Both the initial
 sampled uniformly in each model's axis-aligned bounding box. Warp reuses the exact
 saved libigl samples.
 
+The [Warp failure taxonomy](results/warp-normal-taxonomy/FINDINGS.md) traces all
+12,058 raw pseudonormal disagreements. Among the 12,016 beyond `1e-5 * bbd`,
+9,197 have wrong triangle sets, 1,438 have inconsistent edge/face classifications,
+and 1,381 have NaN vertex-angle weights from unclamped `acos`. Isolated GPU
+replays establish the effects of these causes; a combined diagnostic correction
+resolves every counted failure using Warp's existing float face normals.
+Point-level classifications, intervention signs, exact-predicate checks, and
+representative triangles are published with the report.
+
 The latest [PR comparison at cutoff `1e-5 * bbd`](results/pr2586-warp-cutoff-1e-5-4963/FINDINGS.md)
 recomputed every method on all 49.63 million points: **62 libigl double**, **158
 libigl float**, **12,016 Warp pseudonormal**, and **zero Warp winding/parity**
