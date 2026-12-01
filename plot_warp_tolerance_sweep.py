@@ -74,7 +74,9 @@ def main():
     fig.colorbar(im, ax=ax, label="Total disagreements")
     fig.suptitle("49,630,000 cached queries; count only d > 1e-5 × bounding-box diagonal")
     fig.savefig(roots[1] / "tolerance_tradeoff.png", dpi=180)
-    fig.savefig(roots[1] / "tolerance_tradeoff.svg")
+    svg = roots[1] / "tolerance_tradeoff.svg"
+    fig.savefig(svg)
+    svg.write_text("\n".join(line.rstrip() for line in svg.read_text().splitlines()) + "\n")
     plt.close(fig)
 
 
