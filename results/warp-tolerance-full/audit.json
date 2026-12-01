@@ -1,0 +1,9 @@
+{
+  "models": 4963,
+  "configurations": 42,
+  "points": 49630000,
+  "all_counts_match_saved_signs": true,
+  "all_default_signs_match_cached_baseline": true,
+  "all_transitions_balance": true,
+  "original_failure_and_sample_counts_verified": true
+}

@@ -1,0 +1,37 @@
+{
+  "warp_revision": "915c3d4f56432e557339752eb619a7930c813d66",
+  "warp_version": "1.21.0.dev0",
+  "native_hashes": {
+    "mesh.h": "a75f1f5de30a2c514b42810b614b616b43f1a98e386ad14500e3db1428c1635c",
+    "intersect.h": "16cef06dc4750b881191bc3a86952ada40a39285036ba1dd0666cf73a1b2f882",
+    "vec.h": "65c6ba5b8d63d9b69a7e25a162bf97c64bc1384f576e2232d693bdf867cbceeb",
+    "builtin.h": "b9c8eec7584d18fede17618f1269ac11fa0bab6b79a078fe960dcfb4ff36d161"
+  },
+  "harness_hashes": {
+    "warp_tolerance_query.py": "fd28154ef71fecf19cf08ceeabeb1319fe9adb3bb457372cb6a9612fe51a75be",
+    "sweep_warp_tolerances.py": "614a4f2c64643d2507912be286a4664473422ac3289a01f5e6ecc692521930a9",
+    "audit_warp_tolerance_sweep.py": "12c7ff887ad3256185b0590c3bf3f9d0e7ba9291c5d9bf604f0f47c3e5ce3cc1",
+    "test_warp_tolerance_query.py": "9fe9eac0610fac09c423626cb339b0365a151a2adfdc2588e63108f2c858b388",
+    "gpu_tolerance_sweep.sh": "627ef92c643b0af27afa0d39efb9e1b8cb46ce22121956088bea0f352e571f76",
+    "plot_warp_tolerance_sweep.py": "7caef73d8458807bde799a58a4f3e4d25b9b50733058e29d77a424a692d74bb6"
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell MIG 2g.48gb",
+  "cpu_quota": "400000 100000",
+  "gpu_admission": "Shared machine-wide locks in batches of at most200models. Broad/refined passes overlapped under shared admission; timings are diagnostic elapsed times, not uncontended performance measurements.",
+  "native_algorithm": "Original mesh_query_point_sign_normal body, same arithmetic/BVH/order. Replace sliver literal with runtime float. Existing epsilon passed from runtime float grid. Read final diagnostics after unchanged sign computation. No acos clamp, no classification/membership/normal changes.",
+  "validation": "Runtime public epsilon path matches stock native signs,faces,closest points on three representative meshes over17epsilons plus duplicate configurations; runtime sliver=1 rejects all triangles as expected. Every model rechecks default signs,faces,closest points against original cached outputs.",
+  "kernel_compilation_seconds": 0.38378,
+  "kernel_module_hash": "cb300b7",
+  "compile_note": "One cached native module for all170grid,42broad full-set,31refined full-set configurations. A separate module compares the unmodified public query.",
+  "test_results": {
+    "unittest_tests_passed": 2,
+    "ruff": "passed",
+    "shell_syntax": "passed",
+    "independent_audits": [
+      "170-configuration initial grid passed",
+      "42-configuration full pass passed",
+      "31-configuration full refinement passed"
+    ],
+    "full_set_unique_configurations": 67
+  }
+}

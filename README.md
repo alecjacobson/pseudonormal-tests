@@ -5,6 +5,14 @@ Compare libigl and Warp mesh distances and signs on Thingi10K. Both the initial
 sampled uniformly in each model's axis-aligned bounding box. Warp reuses the exact
 saved libigl samples.
 
+The [Warp tolerance sweep](results/warp-tolerance-refined/FINDINGS.md) changes
+only the existing relative epsilon and sliver cutoff. It starts with all cached
+failures and controls, then checks candidate settings on all 49.63 million points,
+including previously correct queries. The report separates repaired and newly
+introduced disagreements and records changes to closest points. Parameters are
+runtime inputs to one compiled native-query harness; upstream Warp is unchanged.
+See the [reproduction commands](results/warp-tolerance-refined/REPRODUCE.md).
+
 The [Warp failure taxonomy](results/warp-normal-taxonomy/FINDINGS.md) traces all
 12,058 raw pseudonormal disagreements. Among the 12,016 beyond `1e-5 * bbd`,
 9,197 have wrong triangle sets, 1,438 have inconsistent edge/face classifications,

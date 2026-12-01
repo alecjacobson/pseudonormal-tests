@@ -1,0 +1,157 @@
+[
+  {
+    "name": "e0.001_s1e-06",
+    "epsilon": 0.001,
+    "sliver": 1e-06
+  },
+  {
+    "name": "e0.0001_s1e-06",
+    "epsilon": 0.0001,
+    "sliver": 1e-06
+  },
+  {
+    "name": "e0.0001_s1e-05",
+    "epsilon": 0.0001,
+    "sliver": 1e-05
+  },
+  {
+    "name": "e0.0001_s3e-05",
+    "epsilon": 0.0001,
+    "sliver": 3e-05
+  },
+  {
+    "name": "e0.0001_s0.0001",
+    "epsilon": 0.0001,
+    "sliver": 0.0001
+  },
+  {
+    "name": "e0.0001_s0.0003",
+    "epsilon": 0.0001,
+    "sliver": 0.0003
+  },
+  {
+    "name": "e0.0002_s1e-06",
+    "epsilon": 0.0002,
+    "sliver": 1e-06
+  },
+  {
+    "name": "e0.0002_s1e-05",
+    "epsilon": 0.0002,
+    "sliver": 1e-05
+  },
+  {
+    "name": "e0.0002_s3e-05",
+    "epsilon": 0.0002,
+    "sliver": 3e-05
+  },
+  {
+    "name": "e0.0002_s0.0001",
+    "epsilon": 0.0002,
+    "sliver": 0.0001
+  },
+  {
+    "name": "e0.0002_s0.0003",
+    "epsilon": 0.0002,
+    "sliver": 0.0003
+  },
+  {
+    "name": "e0.0003_s1e-06",
+    "epsilon": 0.0003,
+    "sliver": 1e-06
+  },
+  {
+    "name": "e0.0003_s1e-05",
+    "epsilon": 0.0003,
+    "sliver": 1e-05
+  },
+  {
+    "name": "e0.0003_s3e-05",
+    "epsilon": 0.0003,
+    "sliver": 3e-05
+  },
+  {
+    "name": "e0.0003_s0.0001",
+    "epsilon": 0.0003,
+    "sliver": 0.0001
+  },
+  {
+    "name": "e0.0003_s0.0003",
+    "epsilon": 0.0003,
+    "sliver": 0.0003
+  },
+  {
+    "name": "e0.0004_s1e-06",
+    "epsilon": 0.0004,
+    "sliver": 1e-06
+  },
+  {
+    "name": "e0.0004_s1e-05",
+    "epsilon": 0.0004,
+    "sliver": 1e-05
+  },
+  {
+    "name": "e0.0004_s3e-05",
+    "epsilon": 0.0004,
+    "sliver": 3e-05
+  },
+  {
+    "name": "e0.0004_s0.0001",
+    "epsilon": 0.0004,
+    "sliver": 0.0001
+  },
+  {
+    "name": "e0.0004_s0.0003",
+    "epsilon": 0.0004,
+    "sliver": 0.0003
+  },
+  {
+    "name": "e0.0005_s1e-06",
+    "epsilon": 0.0005,
+    "sliver": 1e-06
+  },
+  {
+    "name": "e0.0005_s1e-05",
+    "epsilon": 0.0005,
+    "sliver": 1e-05
+  },
+  {
+    "name": "e0.0005_s3e-05",
+    "epsilon": 0.0005,
+    "sliver": 3e-05
+  },
+  {
+    "name": "e0.0005_s0.0001",
+    "epsilon": 0.0005,
+    "sliver": 0.0001
+  },
+  {
+    "name": "e0.0005_s0.0003",
+    "epsilon": 0.0005,
+    "sliver": 0.0003
+  },
+  {
+    "name": "e0.0006_s1e-06",
+    "epsilon": 0.0006,
+    "sliver": 1e-06
+  },
+  {
+    "name": "e0.0006_s1e-05",
+    "epsilon": 0.0006,
+    "sliver": 1e-05
+  },
+  {
+    "name": "e0.0006_s3e-05",
+    "epsilon": 0.0006,
+    "sliver": 3e-05
+  },
+  {
+    "name": "e0.0006_s0.0001",
+    "epsilon": 0.0006,
+    "sliver": 0.0001
+  },
+  {
+    "name": "e0.0006_s0.0003",
+    "epsilon": 0.0006,
+    "sliver": 0.0003
+  }
+]

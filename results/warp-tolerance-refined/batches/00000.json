@@ -1,0 +1,10 @@
+{
+  "completed_this_process": 200,
+  "offset": 0,
+  "limit": 200,
+  "elapsed_seconds": 20.28106499486603,
+  "load_seconds": 0.5836992932017893,
+  "mesh_upload_build_seconds": 12.133834270760417,
+  "queries_and_download_seconds": 1.1022814782336354,
+  "metrics_and_save_seconds": 6.349413420539349
+}

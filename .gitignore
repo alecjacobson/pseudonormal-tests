@@ -6,3 +6,5 @@ results/*/points/
 results/*/per_model.jsonl
 results/*/timings.jsonl
 results/*/cases.jsonl
+results/warp-tolerance-*/metrics/
+results/warp-tolerance-*/per_model.csv
